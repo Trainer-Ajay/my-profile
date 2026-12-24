@@ -1,326 +1,1096 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ajay Kumar Shukla | Founder - Training Humans</title>
+
+    <title>Ajay Kumar Shukla | Integrated Corporate Training Expert | Training Humans</title>
+
+    <meta name="description" content="Ajay Kumar Shukla, Founder of Training Humans. Integrated Corporate Training Expert specialising in AI, Data Analytics, Leadership, Emotional Intelligence, NLP and Corporate Wellness.">
+    <meta name="author" content="Ajay Kumar Shukla">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0f172a">
+
+    <link rel="canonical" href="https://trainer-ajay.github.io/my-profile/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ajay Kumar Shukla | Training Humans">
+    <meta property="og:description" content="Integrated Corporate Training Expert – AI, Data, Leadership, Behaviour and Wellness.">
+    <meta property="og:url" content="https://trainer-ajay.github.io/my-profile/">
+    <meta property="og:image" content="https://trainer-ajay.github.io/my-profile/profile.jpg">
+
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
     <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0f172a; color: #f8fafc; scroll-behavior: smooth; }
-        .glass-nav { background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid #1e293b; }
-        .hero-gradient { background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.15), transparent); }
-        .card-gradient { background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%); border: 1px solid #334155; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
-        .card-gradient:hover { border-color: #38bdf8; transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5); }
-        .accent-text { background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .stat-badge { background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.2); }
-        .training-tag { background: #334155; color: #94a3b8; padding: 2px 10px; border-radius: 6px; font-size: 0.7rem; font-weight: 600; display: inline-block; margin: 2px; }
+        html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+        }
+
+        .glass-nav {
+            background: rgba(15,23,42,.94);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .hero-gradient {
+            background:
+                radial-gradient(circle at 85% 15%, rgba(56,189,248,.16), transparent 35%),
+                radial-gradient(circle at 5% 80%, rgba(129,140,248,.10), transparent 35%);
+        }
+
+        .accent-text {
+            background: linear-gradient(90deg,#38bdf8,#818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card {
+            background: linear-gradient(145deg,#1e293b,#111c30);
+            border: 1px solid #334155;
+            transition: .3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: #38bdf8;
+            box-shadow: 0 15px 35px rgba(0,0,0,.25);
+        }
+
+        .section-line {
+            width: 65px;
+            height: 4px;
+            background: #38bdf8;
+            margin: 15px auto 0;
+            border-radius: 10px;
+        }
+
+        .training-tag {
+            display: inline-block;
+            background: #334155;
+            color: #cbd5e1;
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-size: 11px;
+            margin: 3px;
+        }
+
+        .gallery-image {
+            transition: transform .5s ease;
+            cursor: pointer;
+        }
+
+        .gallery-image:hover {
+            transform: scale(1.04);
+        }
+
+        .timeline {
+            border-left: 2px solid #334155;
+            padding-left: 25px;
+            margin-left: 8px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 35px;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -33px;
+            top: 6px;
+            width: 14px;
+            height: 14px;
+            background: #38bdf8;
+            border-radius: 50%;
+            border: 3px solid #0f172a;
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: rgba(0,0,0,.95);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .lightbox.active { display: flex; }
+
+        .lightbox img {
+            max-width: 95%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+
+        .nav-link:hover { color: #38bdf8; }
+
+        .cta-gradient {
+            background: linear-gradient(120deg,#0369a1,#4f46e5);
+        }
+
+        @media(max-width:768px) {
+            .hero-title { font-size: 2.6rem; }
+            .section-padding { padding: 65px 0; }
+        }
     </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ajay Kumar Shukla",
+      "jobTitle": "Integrated Corporate Training Expert",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Training Humans",
+        "url": "https://www.traininghumans.in/"
+      },
+      "url": "https://trainer-ajay.github.io/my-profile/",
+      "sameAs": [
+        "https://www.linkedin.com/in/trainer-ajaykumarshukla/"
+      ]
+    }
+    </script>
 </head>
+
 <body class="selection:bg-sky-500/30">
 
-    <nav class="fixed top-0 w-full z-50 glass-nav px-6 py-4">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <div class="text-xl font-extrabold tracking-tighter">TRAINING <span class="text-sky-400">HUMANS</span></div>
-            <div class="hidden md:flex gap-8 text-sm font-semibold text-slate-400">
-                <a href="#expertise" class="hover:text-sky-400 transition">Expertise</a>
-                <a href="#experience" class="hover:text-sky-400 transition">Experience</a>
-                <a href="#trainings" class="hover:text-sky-400 transition">Trainings</a>
-                <a href="#gallery" class="hover:text-sky-400 transition">Gallery</a>
-                <a href="#academic" class="hover:text-sky-400 transition">Academic</a>
-                <a href="#events" class="hover:text-sky-400 transition">Events</a>
-                <a href="#contact" class="text-sky-400 font-bold">Get In Touch</a>
+<!-- NAVIGATION -->
+
+<nav class="fixed top-0 w-full z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <a href="#home" class="text-xl font-extrabold tracking-tight">
+            TRAINING <span class="text-sky-400">HUMANS</span>
+        </a>
+
+        <div class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-400">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#expertise" class="nav-link">Expertise</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#programmes" class="nav-link">Programmes</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#testimonials" class="nav-link">Testimonials</a>
+            <a href="#credentials" class="nav-link">Credentials</a>
+            <a href="#contact" class="text-sky-400">Contact</a>
+        </div>
+
+        <button id="menuButton"
+            class="lg:hidden text-2xl text-sky-400"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="mobileMenu">
+            ☰
+        </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden px-6 pb-5 space-y-4 text-sm text-slate-300">
+        <a href="#about" class="block">About</a>
+        <a href="#expertise" class="block">Expertise</a>
+        <a href="#experience" class="block">Experience</a>
+        <a href="#programmes" class="block">Programmes</a>
+        <a href="#gallery" class="block">Gallery</a>
+        <a href="#testimonials" class="block">Testimonials</a>
+        <a href="#credentials" class="block">Credentials</a>
+        <a href="#contact" class="block text-sky-400">Contact</a>
+    </div>
+</nav>
+
+<main id="home" class="pt-32">
+
+<!-- HERO SECTION -->
+
+<section class="hero-gradient section-padding">
+<div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+        <div class="relative max-w-lg mx-auto w-full">
+
+            <div class="absolute -inset-5 bg-sky-500/10 blur-3xl rounded-full"></div>
+
+            <img src="profile.jpg"
+                alt="Ajay Kumar Shukla - Founder of Training Humans"
+                width="600"
+                height="600"
+                fetchpriority="high"
+                class="relative w-full aspect-square object-cover rounded-3xl border-2 border-slate-700 shadow-2xl">
+
+            <div class="absolute -bottom-6 -right-3 bg-slate-900 border border-slate-700 p-5 rounded-2xl shadow-xl">
+                <p class="text-3xl font-extrabold text-sky-400">20+</p>
+                <p class="text-xs text-slate-400 uppercase tracking-wider">Years of Experience</p>
             </div>
         </div>
-    </nav>
 
-    <main class="pt-32 pb-20 hero-gradient">
-        <div class="max-w-7xl mx-auto px-6">
-            
-            <div class="flex flex-col lg:flex-row gap-16 items-center mb-32">
-                <div class="w-full lg:w-5/12 relative">
-                    <div class="absolute -top-6 -left-6 w-32 h-32 bg-sky-500/20 rounded-full blur-3xl"></div>
-                    <img src="profile.jpg" alt="Ajay Kumar Shukla" class="relative z-10 w-full aspect-square object-cover rounded-3xl border-2 border-slate-700 shadow-2xl">
-                    <div class="absolute -bottom-6 -right-6 z-20 bg-slate-900 border border-slate-700 p-6 rounded-2xl shadow-xl">
-                        <p class="text-3xl font-black text-sky-400">20+</p>
-                        <p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">Years of Industry Impact</p>
-                    </div>
-                </div>
+        <div>
+            <span class="inline-block bg-sky-500/10 border border-sky-500/30 text-sky-400 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-widest mb-6">
+                Founder – Training Humans
+            </span>
 
-                <div class="w-full lg:w-7/12">
-                    <span class="inline-block py-1 px-3 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-bold uppercase tracking-widest mb-6">Master Trainer & Data Architect</span>
-                    <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-8">Bridging the Gap Between <span class="accent-text">AI-Data Intelligence</span> & Human Potential.</h1>
-                    <p class="text-xl text-slate-400 leading-relaxed mb-10 max-w-2xl">
-                        I help organizations transform their workforce by blending behavioral mastery (NLP) with modern technical literacy (AI & Data). Results-oriented interventions that move the needle on ROI and Team Culture.
-                    </p>
-                    <div class="flex flex-wrap gap-4">
-                        <a href="#trainings" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold px-8 py-4 rounded-xl transition-all shadow-lg shadow-sky-500/20">View Training List</a>
-                        <a href="https://www.linkedin.com/in/trainer-ajaykumarshukla" target="_blank" class="border border-slate-700 hover:bg-slate-800 px-8 py-4 rounded-xl font-bold transition">LinkedIn Profile</a>
-                    </div>
-                </div>
+            <h1 class="hero-title text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+                Ajay Kumar <span class="accent-text">Shukla</span>
+            </h1>
+
+            <h2 class="text-xl md:text-2xl font-bold text-sky-300 mb-5">
+                Integrated Corporate Training Expert
+            </h2>
+
+            <p class="text-slate-400 text-lg leading-relaxed mb-8">
+                Integrating AI, Data Intelligence, Leadership, Human Behaviour
+                and Workplace Wellness to build capable, confident and
+                future-ready professionals.
+            </p>
+
+            <p class="text-slate-500 text-sm leading-relaxed mb-8">
+                Corporate Trainer | AI & Data Analytics Coach |
+                NLP Practitioner | Emotional Intelligence Specialist |
+                Corporate Wellness Trainer
+            </p>
+
+            <div class="flex flex-wrap gap-4">
+                <a href="#programmes"
+                    class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold px-7 py-4 rounded-xl transition">
+                    Explore Training Programmes
+                </a>
+
+                <a href="#contact"
+                    class="border border-slate-600 hover:bg-slate-800 px-7 py-4 rounded-xl font-bold transition">
+                    Hire Me as a Trainer
+                </a>
             </div>
 
-            <section id="expertise" class="mb-32">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl font-bold mb-4">Core Expertise Pillars</h2>
-                    <div class="w-20 h-1 bg-sky-500 mx-auto"></div>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div class="card-gradient p-10 rounded-3xl">
-                        <div class="text-4xl mb-6">🧠</div>
-                        <h3 class="text-xl font-bold mb-4">Behavioral & NLP</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed">Mindset transformation through Neuro-Linguistic Programming. We clear sub-conscious blocks to unlock executive presence and leadership excellence.</p>
-                    </div>
-                    <div class="card-gradient p-10 rounded-3xl">
-                        <div class="text-4xl mb-6">🤖</div>
-                        <h3 class="text-xl font-bold mb-4">AI & Canva Literacy</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed">Demystifying AI (ChatGPT, Gemini) and Visual Branding (Canva) for non-technical teams. Practical tools for 10x productivity.</p>
-                    </div>
-                    <div class="card-gradient p-10 rounded-3xl">
-                        <div class="text-4xl mb-6">📉</div>
-                        <h3 class="text-xl font-bold mb-4">Data Storytelling</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed">Converting raw data into dashboards that tell a story. Expertise in Power BI, Tableau, and SQL for actionable business intelligence.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="experience" class="mb-32">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl font-bold mb-4">Professional Leadership Journey</h2>
-                    <div class="w-20 h-1 bg-sky-500 mx-auto"></div>
-                </div>
-                <div class="space-y-8 max-w-4xl mx-auto">
-                    <div class="border-l-4 border-sky-400 pl-6 ml-2">
-                        <h3 class="text-xl font-bold text-sky-400">Founder & Corporate L&D Consultant</h3>
-                        <p class="text-sm text-slate-400 font-semibold mb-2">Training Humans • 2024 - Present</p>
-                        <p class="text-slate-400 text-sm leading-relaxed">
-                            Synthesizing 20+ years of commercial excellence to design high-ROI workforce transformation programs. Blending data-driven analytics with cognitive behavioral tools to build agile corporate frameworks.
-                        </p>
-                    </div>
-                    <div class="border-l-4 border-slate-700 pl-6 ml-2">
-                        <h3 class="text-xl font-bold text-slate-200">Commercial & Sales Leadership Roles</h3>
-                        <p class="text-sm text-slate-500 font-semibold mb-2">Novartis | AstraZeneca | Boston Scientific</p>
-                        <p class="text-slate-400 text-sm leading-relaxed">
-                            Spent over two decades scaling high-performance sales frameworks, managing multi-million dollar business lines, and building high-performance teams within highly competitive corporate ecosystems.
-                        </p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="trainings" class="mb-32 bg-slate-900/50 p-12 rounded-[3rem] border border-slate-800">
-                <div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-16">
-                    <div class="max-w-2xl">
-                        <h2 class="text-4xl font-bold mb-4">Signature Training Interventions</h2>
-                        <p class="text-slate-400">Comprehensive online and offline sessions customized for Corporate, Healthcare, and Campus audiences.</p>
-                    </div>
-                    <div class="stat-badge px-6 py-3 rounded-2xl text-center">
-                        <p class="text-sky-400 font-bold text-xl">100+</p>
-                        <p class="text-[10px] text-slate-500 uppercase font-black">Sessions Delivered</p>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                    <div class="space-y-10">
-                        <div class="group">
-                            <h4 class="text-sky-400 font-bold text-lg mb-3 flex items-center gap-2">
-                                <span class="w-8 h-[2px] bg-sky-500"></span> AI & Digital Tools
-                            </h4>
-                            <p class="text-white font-bold mb-2">AI Productivity Mastery for Non-Tech Professionals</p>
-                            <p class="text-slate-400 text-sm mb-4">Empowering employees to use Generative AI for practical prompt engineering, day-to-day workflow automation, and Canva for business visual assets.</p>
-                            <div class="flex flex-wrap">
-                                <span class="training-tag">AI Literacy</span>
-                                <span class="training-tag">Canva Branding</span>
-                                <span class="training-tag">Prompt Engineering</span>
-                            </div>
-                        </div>
-
-                        <div class="group">
-                            <h4 class="text-purple-400 font-bold text-lg mb-3 flex items-center gap-2">
-                                <span class="w-8 h-[2px] bg-purple-500"></span> Behavior & Sales
-                            </h4>
-                            <p class="text-white font-bold mb-2">Persuasive Psychology & Sales Mastery</p>
-                            <p class="text-slate-400 text-sm mb-4">Blending 20 years of commercial sales leadership with NLP frameworks to enhance team negotiation, corporate communication accuracy, and advanced relationship dynamics.</p>
-                            <div class="flex flex-wrap">
-                                <span class="training-tag">Sales NLP</span>
-                                <span class="training-tag">Behavioral Sales</span>
-                                <span class="training-tag">Negotiation Mastery</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="space-y-10">
-                        <div class="group">
-                            <h4 class="text-indigo-400 font-bold text-lg mb-3 flex items-center gap-2">
-                                <span class="w-8 h-[2px] bg-indigo-500"></span> Advanced Data Analytics
-                            </h4>
-                            <p class="text-white font-bold mb-2">Data-Driven Decision Making with Power BI</p>
-                            <p class="text-slate-400 text-sm mb-4">Technical upskilling in MySQL, automated executive dashboards, and Power BI architecture. Special focus on HR Analytics modules for data storytelling.</p>
-                            <div class="flex flex-wrap">
-                                <span class="training-tag">Power BI</span>
-                                <span class="training-tag">SQL Strategy</span>
-                                <span class="training-tag">HR Analytics</span>
-                            </div>
-                        </div>
-
-                        <div class="group">
-                            <h4 class="text-emerald-400 font-bold text-lg mb-3 flex items-center gap-2">
-                                <span class="w-8 h-[2px] bg-emerald-500"></span> Leadership & EQ
-                            </h4>
-                            <p class="text-white font-bold mb-2">The Modern Manager: Tech to Human Leadership</p>
-                            <p class="text-slate-400 text-sm mb-4">Cultivating Emotional Intelligence, conflict management frameworks, mindfulness to mitigate tech-driven burnout, and executive change management strategies.</p>
-                            <div class="flex flex-wrap">
-                                <span class="training-tag">EQ Mastery</span>
-                                <span class="training-tag">Conflict Resolution</span>
-                                <span class="training-tag">Executive Presence</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="gallery" class="mb-32">
-                <div class="text-center mb-12">
-                    <h2 class="text-3xl font-bold mb-4">Training Sessions & Impact Assets</h2>
-                    <p class="text-slate-400 max-w-xl mx-auto text-sm">Visual deep dives into ongoing interventions, dashboard cases, and live delivery settings.</p>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-sky-500 transition-all duration-300">
-                        <img src="ai-session.jpg" alt="AI Masterclass Session" onerror="this.src='https://placehold.co/600x400?text=Live+AI+Productivity+Cohort'" class="w-full h-48 object-cover">
-                        <div class="p-6">
-                            <h4 class="text-white font-bold text-base mb-1">AI Productivity Interventions</h4>
-                            <p class="text-slate-400 text-xs mb-4">Hands-on applications showing prompt mapping workflows across non-technical branches.</p>
-                            <a href="#" class="text-sky-400 text-xs font-bold hover:underline">View Session Deck →</a>
-                        </div>
-                    </div>
-                    <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-sky-500 transition-all duration-300">
-                        <img src="powerbi-session.jpg" alt="Power BI Case Presentation" onerror="this.src='https://placehold.co/600x400?text=HR+Analytics+Case+Builds'" class="w-full h-48 object-cover">
-                        <div class="p-6">
-                            <h4 class="text-white font-bold text-base mb-1">Data & Analytics Case Studies</h4>
-                            <p class="text-slate-400 text-xs mb-4">Interactive custom automated dashboard templates built using real-world enterprise metrics.</p>
-                            <a href="#" class="text-sky-400 text-xs font-bold hover:underline">View Interactive Dashboard →</a>
-                        </div>
-                    </div>
-                    <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg hover:border-sky-500 transition-all duration-300">
-                        <img src="nlp-session.jpg" alt="NLP Corporate Ecosystem" onerror="this.src='https://placehold.co/600x400?text=Cognitive+Leadership+Forums'" class="w-full h-48 object-cover">
-                        <div class="p-6">
-                            <h4 class="text-white font-bold text-base mb-1">Executive NLP & Focus Circles</h4>
-                            <p class="text-slate-400 text-xs mb-4">Interactive cognitive re-framing workshops configured for senior corporate leadership layers.</p>
-                            <a href="#" class="text-sky-400 text-xs font-bold hover:underline">View Delivery Footprint →</a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <div id="academic" class="grid grid-cols-1 md:grid-cols-2 gap-16 mb-32 items-center">
+            <div class="flex flex-wrap gap-8 mt-12">
                 <div>
-                    <h2 class="text-4xl font-bold mb-6">Academic Excellence</h2>
-                    <p class="text-lg text-slate-400 mb-8 italic">"As an Institutional Academic Partner, I focus on building 'Industry-Ready' talent profiles by merging analytics with soft skills execution."</p>
-                    <div class="space-y-4">
-                        <div class="flex items-start gap-4">
-                            <div class="mt-1 text-sky-400">✔</div>
-                            <div>
-                                <p class="font-bold">Faculty Partner & Guest Lecturer</p>
-                                <p class="text-sm text-slate-400">Delivering Power BI and HR Analytics core modules at BML Munjal University & PhysicsWallah.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4">
-                            <div class="mt-1 text-sky-400">✔</div>
-                            <div>
-                                <p class="font-bold">Campus to Corporate Specialist</p>
-                                <p class="text-sm text-slate-400">Focusing on interview alignment metrics, emotional resilience structures, and workplace communication setups.</p>
-                            </div>
-                        </div>
-                    </div>
+                    <p class="text-3xl font-extrabold text-sky-400">2,000+</p>
+                    <p class="text-xs text-slate-500">Learners Reached</p>
                 </div>
-                <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-8 rounded-3xl border border-slate-700">
-                    <h3 class="text-xl font-bold mb-6 uppercase tracking-widest text-slate-500">Industries Served</h3>
-                    <div class="grid grid-cols-2 gap-4">
-                        <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 text-center font-semibold text-slate-300">Healthcare</div>
-                        <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 text-center font-semibold text-slate-300">IT & Tech</div>
-                        <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 text-center font-semibold text-slate-300">Manufacturing</div>
-                        <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 text-center font-semibold text-slate-300">Academia</div>
-                        <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 text-center font-semibold text-sky-400">Pharma</div>
-                        <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 text-center font-semibold text-slate-300">Govt. Sector</div>
-                    </div>
+                <div>
+                    <p class="text-3xl font-extrabold text-sky-400">80+</p>
+                    <p class="text-xs text-slate-500">Training Programmes</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-extrabold text-sky-400">20+</p>
+                    <p class="text-xs text-slate-500">Years of Experience</p>
                 </div>
             </div>
+        </div>
+    </div>
+</div>
+</section>
 
-            <section id="events" class="mb-32">
-                <div class="text-center mb-12">
-                    <h2 class="text-3xl font-bold mb-4">Conducted Events & Active Engagements</h2>
-                    <div class="w-20 h-1 bg-emerald-500 mx-auto mb-4"></div>
-                    <p class="text-slate-400 text-sm max-w-xl mx-auto">Track record of live cohorts and corporate sessions delivered successfully across multiple nodes.</p>
-                </div>
-                <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl max-w-4xl mx-auto">
-                    <div class="overflow-x-auto">
-                        <table class="w-full text-left border-collapse">
-                            <thead>
-                                <tr class="bg-slate-800/70 border-b border-slate-700 text-slate-300 text-sm font-bold">
-                                    <th class="p-4">Engagement & Topic Title</th>
-                                    <th class="p-4">Format & Environment</th>
-                                    <th class="p-4">Cohort Scale</th>
-                                </tr>
-                            </thead>
-                            <tbody class="text-slate-300 text-sm divide-y divide-slate-800/60">
-                                <tr>
-                                    <td class="p-4 font-semibold text-white">AI Tools for Non-AI Users Masterclass</td>
-                                    <td class="p-4 text-slate-400">Virtual Cohort Session | National Delivery</td>
-                                    <td class="p-4"><span class="px-3 py-1 bg-sky-500/10 border border-sky-500/20 text-sky-400 rounded-full font-bold text-xs">55+ Attendees</span></td>
-                                </tr>
-                                <tr>
-                                    <td class="p-4 font-semibold text-white">Specialized HR Analytics Integration</td>
-                                    <td class="p-4 text-slate-400">Core Curriculum Faculty | BML Munjal University</td>
-                                    <td class="p-4"><span class="px-3 py-1 bg-purple-500/10 border border-purple-500/20 text-purple-400 rounded-full font-bold text-xs">BBA Tracks</span></td>
-                                </tr>
-                                <tr>
-                                    <td class="p-4 font-semibold text-white">Advanced Dashboard Visualization Architecture</td>
-                                    <td class="p-4 text-slate-400">Specialist Workshop Delivery | Gurugram Module</td>
-                                    <td class="p-4"><span class="px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 rounded-full font-bold text-xs">Analytics Stream</span></td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            </section>
+<!-- ABOUT SECTION -->
 
-            <section class="mb-32">
-                <h3 class="text-2xl font-bold mb-10 text-center text-slate-400">Verified Global Certifications</h3>
-                <div class="grid grid-cols-2 md:grid-cols-6 gap-6 opacity-80 hover:opacity-100 transition-all">
-                    <img src="cert1.jpg" alt="Google AI Certificate" class="w-full grayscale hover:grayscale-0 transition duration-300 cursor-pointer rounded-lg border border-slate-800 shadow-md">
-                    <img src="cert2.jpg" alt="IBM Relational Databases Certificate" class="w-full grayscale hover:grayscale-0 transition duration-300 cursor-pointer rounded-lg border border-slate-800 shadow-md">
-                    <img src="cert3.jpg" alt="Certified Soft Skills Framework" class="w-full grayscale hover:grayscale-0 transition duration-300 cursor-pointer rounded-lg border border-slate-800 shadow-md">
-                    <img src="cert4.jpg" alt="ISTD Diploma Certification" class="w-full grayscale hover:grayscale-0 transition duration-300 cursor-pointer rounded-lg border border-slate-800 shadow-md">
-                    <img src="cert5.jpg" alt="Certified NLP Trainer Credentials" class="w-full grayscale hover:grayscale-0 transition duration-300 cursor-pointer rounded-lg border border-slate-800 shadow-md">
-                    <img src="cert6.jpg" alt="Advanced Data Structures Engine" class="w-full grayscale hover:grayscale-0 transition duration-300 cursor-pointer rounded-lg border border-slate-800 shadow-md">
-                </div>
-            </section>
+<section id="about" class="section-padding py-24">
+<div class="max-w-6xl mx-auto px-6">
 
-            <section id="contact" class="bg-slate-900 border border-slate-800 rounded-[2.5rem] p-10 md:p-16 text-center shadow-2xl max-w-4xl mx-auto">
-                <div class="max-w-2xl mx-auto">
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">Get in Touch</h2>
-                    <p class="text-slate-400 text-base md:text-lg mb-8 leading-relaxed px-2">
-                        Let’s transform your human capital together. Reach out directly to plan tailored data execution and workforce upskilling frameworks for your teams.
+    <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold">About Me</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="max-w-4xl mx-auto text-center">
+        <p class="text-slate-300 text-lg leading-relaxed mb-6">
+            I am Ajay Kumar Shukla, Founder of Training Humans, with
+            over 20 years of professional experience across pharmaceutical,
+            medical technology, sales leadership, corporate training and
+            business development.
+        </p>
+
+        <p class="text-slate-400 leading-relaxed mb-6">
+            My professional journey has given me an understanding of
+            business performance, people management, workplace challenges
+            and the importance of continuous learning.
+        </p>
+
+        <p class="text-slate-400 leading-relaxed">
+            Through Training Humans, I bring together technical capability
+            and human capability. My approach combines practical learning,
+            real-world applications, behavioural development and
+            measurable learning outcomes.
+        </p>
+    </div>
+</div>
+</section>
+
+<!-- EXPERTISE SECTION -->
+
+<section id="expertise" class="section-padding py-24 bg-slate-900/50">
+<div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Five Core Expertise Areas</h2>
+        <p class="text-slate-400 mt-4">Technology. Intelligence. Leadership. Behaviour. Wellbeing.</p>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+        <div class="card p-8 rounded-3xl">
+            <div class="text-4xl mb-6">🤖</div>
+            <h3 class="text-xl font-bold mb-4 text-sky-400">AI & Digital Productivity</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Helping professionals adopt Generative AI and digital
+                tools to improve workplace productivity, research,
+                communication and business workflows.
+            </p>
+            <div>
+                <span class="training-tag">ChatGPT</span>
+                <span class="training-tag">Gemini</span>
+                <span class="training-tag">Copilot</span>
+                <span class="training-tag">Claude</span>
+                <span class="training-tag">Prompt Engineering</span>
+                <span class="training-tag">Canva</span>
+            </div>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <div class="text-4xl mb-6">📊</div>
+            <h3 class="text-xl font-bold mb-4 text-indigo-400">Data Analytics & BI</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Developing analytical capabilities that help teams
+                convert business data into meaningful insights and
+                informed decisions.
+            </p>
+            <div>
+                <span class="training-tag">Power BI</span>
+                <span class="training-tag">Advanced Excel</span>
+                <span class="training-tag">DAX</span>
+                <span class="training-tag">SQL</span>
+                <span class="training-tag">Python</span>
+                <span class="training-tag">HR Analytics</span>
+            </div>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <div class="text-4xl mb-6">🎯</div>
+            <h3 class="text-xl font-bold mb-4 text-purple-400">Leadership & Behaviour</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Building effective managers and teams through
+                leadership development, communication, interpersonal
+                effectiveness and workplace behaviour.
+            </p>
+            <div>
+                <span class="training-tag">Leadership</span>
+                <span class="training-tag">Communication</span>
+                <span class="training-tag">Negotiation</span>
+                <span class="training-tag">Executive Presence</span>
+                <span class="training-tag">Conflict Management</span>
+            </div>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <div class="text-4xl mb-6">🧠</div>
+            <h3 class="text-xl font-bold mb-4 text-pink-400">Emotional Intelligence & NLP</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Helping individuals improve emotional awareness,
+                empathy, self-regulation, interpersonal relationships
+                and behavioural flexibility.
+            </p>
+            <div>
+                <span class="training-tag">Emotional Intelligence</span>
+                <span class="training-tag">NLP</span>
+                <span class="training-tag">Empathy</span>
+                <span class="training-tag">Self Awareness</span>
+                <span class="training-tag">Behaviour Transformation</span>
+            </div>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <div class="text-4xl mb-6">💚</div>
+            <h3 class="text-xl font-bold mb-4 text-emerald-400">Corporate Health & Wellness</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Supporting healthier workplaces through first aid,
+                CPR, BLS, stress management, mindfulness and
+                workplace wellness interventions.
+            </p>
+            <div>
+                <span class="training-tag">BLS & CPR</span>
+                <span class="training-tag">First Aid</span>
+                <span class="training-tag">Mindfulness</span>
+                <span class="training-tag">Stress Management</span>
+                <span class="training-tag">Digital Wellness</span>
+            </div>
+        </div>
+
+        <div class="card p-8 rounded-3xl flex flex-col justify-center">
+            <h3 class="text-2xl font-extrabold mb-4 accent-text">
+                Integrated Learning Approach
+            </h3>
+            <p class="text-slate-400 text-sm leading-relaxed">
+                Technology enables performance. Data informs decisions.
+                Leadership builds direction. Behaviour drives execution.
+                Wellness sustains performance.
+            </p>
+            <a href="#contact" class="text-sky-400 font-bold text-sm mt-6">
+                Discuss a Training Requirement →
+            </a>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience" class="section-padding py-24">
+<div class="max-w-5xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Professional Journey</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3 class="text-xl font-bold text-sky-400">Founder & Corporate Trainer</h3>
+            <p class="text-sm text-slate-500 mb-3">Training Humans | 2021 – Present</p>
+            <p class="text-slate-400 text-sm leading-relaxed">
+                Designing and delivering corporate learning programmes
+                in AI, Data Analytics, Leadership, Soft Skills,
+                Emotional Intelligence, NLP and Workplace Wellness.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3 class="text-xl font-bold">Consulting & Business Transformation Engagements</h3>
+            <p class="text-sm text-slate-500 mb-3">2025 – 2026</p>
+            <p class="text-slate-400 text-sm leading-relaxed">
+                Consulting engagements involving data analytics,
+                AI adoption, digital transformation and process
+                improvement in the financial services sector.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3 class="text-xl font-bold">Commercial & Sales Leadership</h3>
+            <p class="text-sm text-slate-500 mb-3">
+                Alkem Laboratories | Ranbaxy | AstraZeneca |
+                Novartis | Boston Scientific | St. Jude Medical |
+                MEDICALgorithmics
+            </p>
+            <p class="text-slate-400 text-sm leading-relaxed">
+                More than two decades of experience across
+                pharmaceutical and medical technology businesses,
+                sales leadership, key account management,
+                team development and commercial operations.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- TRAINING PROGRAMMES -->
+
+<section id="programmes" class="section-padding py-24 bg-slate-900/50">
+<div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Signature Training Programmes</h2>
+        <p class="text-slate-400 mt-4">
+            Practical, engaging and customized learning interventions.
+        </p>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+        <div class="card p-8 rounded-3xl">
+            <h3 class="text-xl font-bold text-sky-400 mb-4">01. AI & Digital Productivity Mastery</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Helping employees and business teams understand and
+                apply AI tools in everyday professional workflows.
+            </p>
+            <ul class="text-sm text-slate-300 space-y-2 list-disc pl-5">
+                <li>Generative AI for business professionals</li>
+                <li>Prompt engineering and practical applications</li>
+                <li>ChatGPT, Gemini, Copilot and other AI tools</li>
+                <li>AI for HR, Finance, Sales and Operations</li>
+                <li>Canva and digital content productivity</li>
+            </ul>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <h3 class="text-xl font-bold text-indigo-400 mb-4">02. Data Analytics & Power BI</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Transforming professionals into confident users
+                of business data and analytical tools.
+            </p>
+            <ul class="text-sm text-slate-300 space-y-2 list-disc pl-5">
+                <li>Advanced Excel for business analysis</li>
+                <li>Power BI and interactive dashboards</li>
+                <li>DAX and data modelling</li>
+                <li>HR and People Analytics</li>
+                <li>Data storytelling and decision making</li>
+            </ul>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <h3 class="text-xl font-bold text-purple-400 mb-4">03. Leadership & Soft Skills Excellence</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Developing managers and professionals who can
+                communicate, collaborate and lead effectively.
+            </p>
+            <ul class="text-sm text-slate-300 space-y-2 list-disc pl-5">
+                <li>Leadership and managerial effectiveness</li>
+                <li>Business communication and executive presence</li>
+                <li>Negotiation and influencing skills</li>
+                <li>Conflict resolution and team collaboration</li>
+                <li>Sales effectiveness and customer relationships</li>
+            </ul>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <h3 class="text-xl font-bold text-pink-400 mb-4">04. Emotional Intelligence & NLP</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Developing self-awareness, emotional regulation
+                and constructive workplace relationships.
+            </p>
+            <ul class="text-sm text-slate-300 space-y-2 list-disc pl-5">
+                <li>Emotional Intelligence at work</li>
+                <li>NLP-based communication techniques</li>
+                <li>Empathy and interpersonal effectiveness</li>
+                <li>Stress and emotional regulation</li>
+                <li>Behavioural flexibility and resilience</li>
+            </ul>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <h3 class="text-xl font-bold text-emerald-400 mb-4">05. Corporate Health & Wellness</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                Building awareness and practical skills for
+                safer, healthier and more resilient workplaces.
+            </p>
+            <ul class="text-sm text-slate-300 space-y-2 list-disc pl-5">
+                <li>Basic Life Support and CPR awareness</li>
+                <li>First Aid and emergency response</li>
+                <li>Stress management and relaxation</li>
+                <li>Mindfulness and meditation</li>
+                <li>Workplace and digital wellness</li>
+            </ul>
+        </div>
+
+        <div class="card p-8 rounded-3xl flex flex-col justify-center">
+            <h3 class="text-2xl font-extrabold mb-4">Customized Corporate Learning</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                Every organization has different people, challenges
+                and learning objectives. Programmes can be customized
+                based on training needs analysis, participant profiles
+                and desired outcomes.
+            </p>
+            <a href="#contact"
+                class="inline-block bg-sky-500 text-slate-950 font-bold px-6 py-3 rounded-xl text-center">
+                Request a Training Proposal
+            </a>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- TRAINING GALLERY -->
+
+<section id="gallery" class="section-padding py-24">
+<div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Training in Action</h2>
+        <p class="text-slate-400 mt-4">
+            A glimpse into training sessions, workshops and learning engagements.
+        </p>
+        <div class="section-line"></div>
+    </div>
+
+    <!-- Replace the image paths and descriptions with actual photographs -->
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+        <div class="card rounded-2xl overflow-hidden">
+            <img src="images/ai-training-01.webp"
+                alt="AI training session"
+                loading="lazy" width="600" height="400"
+                class="gallery-image w-full h-56 object-cover"
+                onclick="openLightbox(this.src,this.alt)">
+            <div class="p-5">
+                <h3 class="font-bold">AI & Digital Productivity</h3>
+                <p class="text-xs text-slate-400 mt-2">Practical AI tools and workplace applications.</p>
+            </div>
+        </div>
+
+        <div class="card rounded-2xl overflow-hidden">
+            <img src="images/powerbi-training-01.webp"
+                alt="Power BI training session"
+                loading="lazy" width="600" height="400"
+                class="gallery-image w-full h-56 object-cover"
+                onclick="openLightbox(this.src,this.alt)">
+            <div class="p-5">
+                <h3 class="font-bold">Power BI & Data Analytics</h3>
+                <p class="text-xs text-slate-400 mt-2">Dashboard development and analytical learning.</p>
+            </div>
+        </div>
+
+        <div class="card rounded-2xl overflow-hidden">
+            <img src="images/leadership-training-01.webp"
+                alt="Leadership training workshop"
+                loading="lazy" width="600" height="400"
+                class="gallery-image w-full h-56 object-cover"
+                onclick="openLightbox(this.src,this.alt)">
+            <div class="p-5">
+                <h3 class="font-bold">Leadership & Soft Skills</h3>
+                <p class="text-xs text-slate-400 mt-2">Interactive corporate learning and development.</p>
+            </div>
+        </div>
+
+        <div class="card rounded-2xl overflow-hidden">
+            <img src="images/eq-training-01.webp"
+                alt="Emotional intelligence workshop"
+                loading="lazy" width="600" height="400"
+                class="gallery-image w-full h-56 object-cover"
+                onclick="openLightbox(this.src,this.alt)">
+            <div class="p-5">
+                <h3 class="font-bold">Emotional Intelligence & NLP</h3>
+                <p class="text-xs text-slate-400 mt-2">Behavioural development and group activities.</p>
+            </div>
+        </div>
+
+        <div class="card rounded-2xl overflow-hidden">
+            <img src="images/bls-training-01.webp"
+                alt="BLS and CPR training"
+                loading="lazy" width="600" height="400"
+                class="gallery-image w-full h-56 object-cover"
+                onclick="openLightbox(this.src,this.alt)">
+            <div class="p-5">
+                <h3 class="font-bold">BLS, CPR & First Aid</h3>
+                <p class="text-xs text-slate-400 mt-2">Workplace safety and emergency response training.</p>
+            </div>
+        </div>
+
+        <div class="card rounded-2xl overflow-hidden">
+            <img src="images/university-training-01.webp"
+                alt="University classroom training"
+                loading="lazy" width="600" height="400"
+                class="gallery-image w-full h-56 object-cover"
+                onclick="openLightbox(this.src,this.alt)">
+            <div class="p-5">
+                <h3 class="font-bold">Academic Engagements</h3>
+                <p class="text-xs text-slate-400 mt-2">University and student development sessions.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ORGANIZATIONS AND ACADEMIC ENGAGEMENTS -->
+
+<section id="academic" class="section-padding py-24 bg-slate-900/50">
+<div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Academic & Professional Engagements</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+        <div class="card p-8 rounded-3xl">
+            <h3 class="text-xl font-bold text-sky-400 mb-6">Academic Contributions</h3>
+
+            <div class="space-y-6">
+                <div>
+                    <h4 class="font-bold">BML Munjal University</h4>
+                    <p class="text-sm text-slate-400 mt-1">
+                        Guest Faculty – Data Analytics and Power BI.
                     </p>
-                    <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                        <a href="https://wa.me/919999278323" 
-                           class="w-full sm:w-56 text-center bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold py-4 px-6 rounded-xl transition duration-300 shadow-lg shadow-green-500/10 flex justify-center items-center gap-2">
-                           WhatsApp Me
-                        </a>
-                        <a href="mailto:ajay@traininghumans.co.in" 
-                           class="w-full sm:w-56 text-center bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold py-4 px-6 rounded-xl transition duration-300 shadow-lg shadow-sky-500/10 flex justify-center items-center gap-2">
-                           Get in Touch
-                        </a>
-                    </div>
                 </div>
-            </section>
+
+                <div>
+                    <h4 class="font-bold">Lovely Professional University</h4>
+                    <p class="text-sm text-slate-400 mt-1">
+                        Guest Faculty – FinTech and Microinsurance.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold">Chandigarh University, Lucknow</h4>
+                    <p class="text-sm text-slate-400 mt-1">
+                        AI and Excel for Business Analytics.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <h3 class="text-xl font-bold text-indigo-400 mb-6">Industry Experience</h3>
+
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                Professional experience across pharmaceutical,
+                medical technology, banking and financial services,
+                and corporate learning environments.
+            </p>
+
+            <div class="grid grid-cols-2 gap-3 text-center">
+                <div class="bg-slate-950 p-4 rounded-xl">Pharmaceuticals</div>
+                <div class="bg-slate-950 p-4 rounded-xl">Med-Tech</div>
+                <div class="bg-slate-950 p-4 rounded-xl">Banking & Finance</div>
+                <div class="bg-slate-950 p-4 rounded-xl">Healthcare</div>
+                <div class="bg-slate-950 p-4 rounded-xl">Manufacturing</div>
+                <div class="bg-slate-950 p-4 rounded-xl">Academia</div>
+            </div>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section id="testimonials" class="section-padding py-24">
+<div class="max-w-6xl mx-auto px-6">
+
+    <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold">What Participants & Clients Say</h2>
+        <p class="text-slate-400 mt-4">
+            Feedback from learning engagements and professional collaborations.
+        </p>
+        <div class="section-line"></div>
+    </div>
+
+    <!-- IMPORTANT:
+         Replace these sample placeholders with genuine approved testimonials.
+         Do not publish placeholder content as real feedback.
+    -->
+
+    <div class="grid md:grid-cols-3 gap-7">
+
+        <div class="card p-8 rounded-3xl">
+            <div class="text-4xl text-sky-400 mb-4">“</div>
+            <p class="text-slate-500 text-sm italic mb-6">
+                [Insert an authentic participant testimonial about
+                your training delivery, practical examples and learning experience.]
+            </p>
+            <div class="border-t border-slate-700 pt-5">
+                <p class="font-bold">[Participant Name]</p>
+                <p class="text-xs text-slate-500 mt-1">[Designation / Organization]</p>
+                <p class="text-xs text-sky-400 mt-2">[Training Programme]</p>
+            </div>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <div class="text-4xl text-sky-400 mb-4">“</div>
+            <p class="text-slate-500 text-sm italic mb-6">
+                [Insert genuine feedback from an HR representative,
+                training coordinator or corporate stakeholder.]
+            </p>
+            <div class="border-t border-slate-700 pt-5">
+                <p class="font-bold">[Client Name]</p>
+                <p class="text-xs text-slate-500 mt-1">[Designation / Organization]</p>
+                <p class="text-xs text-sky-400 mt-2">[Corporate Engagement]</p>
+            </div>
+        </div>
+
+        <div class="card p-8 rounded-3xl">
+            <div class="text-4xl text-sky-400 mb-4">“</div>
+            <p class="text-slate-500 text-sm italic mb-6">
+                [Insert authentic feedback from a university student,
+                faculty member or academic coordinator.]
+            </p>
+            <div class="border-t border-slate-700 pt-5">
+                <p class="font-bold">[Faculty / Participant Name]</p>
+                <p class="text-xs text-slate-500 mt-1">[Designation / Institution]</p>
+                <p class="text-xs text-sky-400 mt-2">[Academic Engagement]</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="credentials" class="section-padding py-24 bg-slate-900/50">
+<div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Professional Credentials & Certifications</h2>
+        <p class="text-slate-400 mt-4">
+            Qualifications, professional development and relevant certifications.
+        </p>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-7">
+
+        <div class="card p-4 rounded-2xl">
+            <img src="certificates/certificate-01.jpg"
+                alt="ISTD Trainer Certification"
+                loading="lazy"
+                class="gallery-image w-full h-48 object-contain bg-slate-950 rounded-xl"
+                onclick="openLightbox(this.src,this.alt)">
+            <p class="text-center font-semibold text-sm mt-4">ISTD – Trainer Certification</p>
+        </div>
+
+        <div class="card p-4 rounded-2xl">
+            <img src="certificates/certificate-02.jpg"
+                alt="NLP Trainer Certification"
+                loading="lazy"
+                class="gallery-image w-full h-48 object-contain bg-slate-950 rounded-xl"
+                onclick="openLightbox(this.src,this.alt)">
+            <p class="text-center font-semibold text-sm mt-4">NLP Credentials</p>
+        </div>
+
+        <div class="card p-4 rounded-2xl">
+            <img src="certificates/certificate-03.jpg"
+                alt="AI Certification"
+                loading="lazy"
+                class="gallery-image w-full h-48 object-contain bg-slate-950 rounded-xl"
+                onclick="openLightbox(this.src,this.alt)">
+            <p class="text-center font-semibold text-sm mt-4">AI & Digital Learning</p>
+        </div>
+
+        <div class="card p-4 rounded-2xl">
+            <img src="certificates/certificate-04.jpg"
+                alt="Data Analytics Certification"
+                loading="lazy"
+                class="gallery-image w-full h-48 object-contain bg-slate-950 rounded-xl"
+                onclick="openLightbox(this.src,this.alt)">
+            <p class="text-center font-semibold text-sm mt-4">Data Analytics</p>
+        </div>
+
+        <div class="card p-4 rounded-2xl">
+            <img src="certificates/certificate-05.jpg"
+                alt="BLS Certification"
+                loading="lazy"
+                class="gallery-image w-full h-48 object-contain bg-slate-950 rounded-xl"
+                onclick="openLightbox(this.src,this.alt)">
+            <p class="text-center font-semibold text-sm mt-4">BLS & First Aid</p>
+        </div>
+
+        <div class="card p-4 rounded-2xl">
+            <img src="certificates/certificate-06.jpg"
+                alt="Additional Professional Credential"
+                loading="lazy"
+                class="gallery-image w-full h-48 object-contain bg-slate-950 rounded-xl"
+                onclick="openLightbox(this.src,this.alt)">
+            <p class="text-center font-semibold text-sm mt-4">Additional Credentials</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="section-padding py-20">
+<div class="max-w-6xl mx-auto px-6">
+
+    <div class="cta-gradient rounded-3xl p-10 md:p-16 text-center shadow-2xl">
+
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-6">
+            Let's Build a Future-Ready Workforce
+        </h2>
+
+        <p class="text-white/80 max-w-2xl mx-auto mb-9 leading-relaxed">
+            Looking for an experienced corporate trainer for AI,
+            Data Analytics, Leadership, Emotional Intelligence,
+            Behavioural Development or Workplace Wellness?
+            Let's discuss your organization's learning requirements.
+        </p>
+
+        <a href="#contact"
+            class="inline-block bg-white text-slate-900 font-extrabold px-9 py-4 rounded-xl hover:bg-slate-200 transition">
+            Discuss Your Training Requirements
+        </a>
+
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="section-padding py-24">
+<div class="max-w-5xl mx-auto px-6">
+
+    <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Let's Connect</h2>
+        <p class="text-slate-400 mt-4">
+            For corporate training, institutional collaborations and consulting engagements.
+        </p>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="card rounded-3xl p-8 md:p-12 text-center">
+
+        <h3 class="text-2xl font-bold mb-3">
+            Ajay Kumar Shukla
+        </h3>
+
+        <p class="text-sky-400 font-semibold mb-8">
+            Founder – Training Humans
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-6 mb-10 text-sm">
+
+            <div>
+                <p class="text-slate-500 mb-2">Email</p>
+                <a href="mailto:ajay@traininghumans.co.in"
+                    class="text-white hover:text-sky-400">
+                    ajay@traininghumans.co.in
+                </a>
+            </div>
+
+            <div>
+                <p class="text-slate-500 mb-2">Phone</p>
+                <a href="tel:+919999278323"
+                    class="text-white hover:text-sky-400">
+                    +91 99992 78323
+                </a>
+            </div>
+
+            <div>
+                <p class="text-slate-500 mb-2">Location</p>
+                <p class="text-white">Ghaziabad | Delhi NCR | India</p>
+            </div>
 
         </div>
-    </main>
 
-    <footer class="py-12 border-t border-slate-800 text-center text-slate-500 text-sm">
-        <p>© 2026 Ajay Kumar Shukla | TrainingHumans.in | Ghaziabad, Delhi NCR</p>
-    </footer>
+        <div class="flex flex-wrap justify-center gap-4">
+
+            <a href="https://wa.me/919999278323"
+                target="_blank" rel="noopener noreferrer"
+                class="bg-[#25D366] text-white font-bold px-7 py-4 rounded-xl hover:opacity-90">
+                WhatsApp
+            </a>
+
+            <a href="mailto:ajay@traininghumans.co.in"
+                class="bg-sky-500 text-slate-950 font-bold px-7 py-4 rounded-xl hover:bg-sky-400">
+                Email Me
+            </a>
+
+            <a href="https://www.linkedin.com/in/trainer-ajaykumarshukla/"
+                target="_blank" rel="noopener noreferrer"
+                class="border border-slate-600 px-7 py-4 rounded-xl font-bold hover:bg-slate-800">
+                LinkedIn
+            </a>
+
+        </div>
+
+        <div class="mt-9 pt-7 border-t border-slate-700">
+            <a href="https://www.traininghumans.in/"
+                target="_blank" rel="noopener noreferrer"
+                class="text-sky-400 font-bold hover:underline">
+                Visit TrainingHumans.in →
+            </a>
+        </div>
+
+    </div>
+</div>
+</section>
+
+</main>
+
+<!-- LIGHTBOX -->
+
+<div id="lightbox"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Enlarged image"
+    onclick="if(event.target===this) closeLightbox()">
+
+    <button onclick="closeLightbox()"
+        aria-label="Close image"
+        class="absolute top-6 right-8 text-white text-4xl">
+        &times;
+    </button>
+
+    <div class="text-center">
+        <img id="lightboxImage" src="" alt="">
+        <p id="lightboxCaption" class="text-slate-300 text-sm mt-4"></p>
+    </div>
+</div>
+
+<!-- FOOTER -->
+
+<footer class="border-t border-slate-800 py-10 text-center px-6">
+
+    <p class="font-extrabold text-lg">
+        TRAINING <span class="text-sky-400">HUMANS</span>
+    </p>
+
+    <p class="text-slate-500 text-sm mt-3">
+        Ajay Kumar Shukla | Integrated Corporate Training Expert
+    </p>
+
+    <p class="text-slate-600 text-xs mt-4">
+        © <span id="year"></span> Training Humans. All Rights Reserved.
+    </p>
+
+    <div class="flex justify-center gap-6 text-xs text-slate-500 mt-5">
+        <a href="https://www.traininghumans.in/" target="_blank" rel="noopener noreferrer">Website</a>
+        <a href="https://www.linkedin.com/in/trainer-ajaykumarshukla/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#home">Back to Top ↑</a>
+    </div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+    // Mobile navigation
+    const menuButton = document.getElementById("menuButton");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuButton.addEventListener("click", function() {
+        const isHidden = mobileMenu.classList.toggle("hidden");
+        menuButton.setAttribute("aria-expanded", String(!isHidden));
+        menuButton.textContent = isHidden ? "☰" : "✕";
+    });
+
+    // Close mobile menu after clicking a navigation link
+    document.querySelectorAll("#mobileMenu a").forEach(link => {
+        link.addEventListener("click", function() {
+            mobileMenu.classList.add("hidden");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.textContent = "☰";
+        });
+    });
+
+    // Image lightbox
+    function openLightbox(src, alt) {
+        const lightbox = document.getElementById("lightbox");
+        document.getElementById("lightboxImage").src = src;
+        document.getElementById("lightboxImage").alt = alt;
+        document.getElementById("lightboxCaption").textContent = alt;
+        lightbox.classList.add("active");
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+        document.getElementById("lightbox").classList.remove("active");
+        document.body.style.overflow = "";
+    }
+
+    // Close lightbox with Escape
+    document.addEventListener("keydown", function(event) {
+        if(event.key === "Escape") closeLightbox();
+    });
+
+    // Dynamic copyright year
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 
 </body>
 </html>
